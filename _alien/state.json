@@ -1,0 +1,22 @@
+{
+   "args" : [
+      "root",
+      "_alien",
+      "meta_prop",
+      {}
+   ],
+   "install" : {
+      "download_rule" : "warn",
+      "mm" : {
+         "distname" : "Alien-MLPack"
+      },
+      "patch" : null,
+      "root" : "/usr/local/google/home/cjac/src/github/c9h/PDL/Alien-MLPack/_alien",
+      "stage" : "/usr/local/google/home/cjac/src/github/c9h/PDL/Alien-MLPack/blib/lib/auto/share/dist/Alien-MLPack"
+   },
+   "plugin_instance" : {},
+   "runtime" : {
+      "alien_build_version" : "2.88",
+      "install_type" : "system"
+   }
+}
